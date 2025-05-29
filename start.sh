@@ -1,3 +1,11 @@
+tmux new-window -n "front-nvim"
+tmux send-keys "nix develop" C-m
+tmux send-keys "nvim chess-frontend" C-m
+
+tmux new-window -n "back-nvim"
+tmux send-keys "nix develop" C-m
+tmux send-keys "nvim chess-backend" C-m
+
 # frontend
 tmux new-window -n "frontend"
 tmux send-keys "nix develop" C-m

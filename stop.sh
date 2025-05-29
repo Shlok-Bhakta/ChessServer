@@ -1,3 +1,5 @@
+tmux kill-window -t "front-nvim"
+tmux kill-window -t "back-nvim"
 tmux kill-window -t "backend"
 tmux kill-window -t "frontend"
 tmux kill-window -t "docs"
