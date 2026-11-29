@@ -1,5 +1,6 @@
 ---
 import "../styles/global.css";
+import ChessBoard from "../components/chessboard/chessboard.svelte" 
 ---
 
 <html lang="en">
@@ -10,7 +11,7 @@ import "../styles/global.css";
 		<meta name="generator" content={Astro.generator} />
 		<title>Astro</title>
 	</head>
-	<body>
-		<h1 class="">Astro</h1>
-	</body>
+	<body class="bg-mantle">
+    <ChessBoard client:load/>
+  </body>
 </html>
